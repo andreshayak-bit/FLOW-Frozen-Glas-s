@@ -1,22 +1,21 @@
-# FLOW Frozen Glass: bootstrap plugin
+# FLOW Frozen Glass: compatibility diagnostic
 
-This directory contains the first executable plugin source for the FLOW Frozen Glass project.
+## Current build: 0.2.0
 
-## Current build: 0.1.0
+- Declares the minimum Python SDK as `>=1.4.6.4`.
+- Checks whether all five Partial Hooks methods are exposed by the loaded plugin base class.
+- Shows the diagnostic result on the plugin settings screen.
+- Preserves the preparation preference.
 
-- Confirms that the host can discover and load a Python plugin.
-- Exposes a small settings page.
-- Persists one preparation preference.
-- Logs load, unload, and setting changes.
+## Important limitation
 
-## Explicit limitation
+The method-presence check confirms only that the SDK API is exposed. It does **not** prove that the app build contains the exteraHook 1.0 runtime or that a hook can be installed into a specific chat method. This build installs no native UI hooks and does not change chat appearance.
 
-This bootstrap does **not** recolor chat bubbles, navigation, dialogs, or other native AyuGram screens. The preference switch is a saved placeholder for the next implementation stage. No native UI hooks are installed yet.
+## Next validation
 
-## Compatibility
+After the plugin updates, open its settings and report the Partial Hooks diagnostic line. If the API is present, the next step is a carefully scoped runtime test against a verified, harmless target method from the exact AyuGram build.
 
-The source uses the documented exteraGram `BasePlugin` and `ui.settings` interfaces. AyuGram's build label alone does not establish that its bundled SDK is identical. Installation and runtime validation on the target build are still required.
+## Source files
 
-## File
-
-The plugin source is `flow_frozen_glass.py`; keep the filename aligned with `__id__`.
+- `flow_frozen_glass.py`: readable Python source.
+- `flow_frozen_glass.plugin`: catalog install artifact.
