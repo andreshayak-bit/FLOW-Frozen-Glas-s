@@ -1,0 +1,42 @@
+from typing import Any, List
+
+from base_plugin import BasePlugin
+from ui.settings import Header, Switch, Text
+
+__id__ = "flow_frozen_glass"
+__name__ = "FLOW Frozen Glass"
+__description__ = "A quiet frozen-glass appearance foundation for AyuGram."
+__author__ = "andreshayak-bit"
+__version__ = "0.1.0"
+__icon__ = "exteraPlugins/1"
+__category__ = ["appearance"]
+
+
+class FlowFrozenGlassPlugin(BasePlugin):
+    """Bootstrap release: verifies plugin loading and settings rendering."""
+
+    def on_plugin_load(self):
+        self.logger.info("FLOW Frozen Glass 0.1.0 loaded")
+
+    def on_plugin_unload(self):
+        self.logger.info("FLOW Frozen Glass unloaded")
+
+    def create_settings(self) -> List[Any]:
+        return [
+            Header(text="FLOW Frozen Glass"),
+            Text(
+                text="Bootstrap 0.1.0",
+                subtext="Проверка загрузки плагина и отображения настроек.",
+            ),
+            Header(text="Визуальная концепция"),
+            Text(
+                text="Frozen Glass",
+                subtext="Тёмный графит • ледяное стекло • холодные голубые акценты.",
+            ),
+            Switch(
+                key="preview_enabled",
+                text="Включить подготовку визуального слоя",
+                subtext="Настройка сохраняется, но пока не меняет нативный интерфейс чатов.",
+                default=False,
+            ),
+        ]
