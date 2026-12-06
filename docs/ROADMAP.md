@@ -7,9 +7,9 @@
 - [ ] Verify the installed AyuGram build and plugin API.
 
 ## Phase 1: minimal safe plugin
-- [ ] Confirm SDK version and supported metadata format.
-- [ ] Create a minimal plugin with lifecycle logging only.
-- [ ] Validate installation and enable/disable behavior.
+- [x] Confirm the documented exteraGram metadata and settings pattern.
+- [x] Add a minimal lifecycle-and-settings bootstrap source.
+- [ ] Validate installation and enable/disable behavior on the target AyuGram build.
 - [ ] Confirm clean unload behavior.
 
 ## Phase 2: plugin-owned Frozen Glass UI
