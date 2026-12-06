@@ -8,16 +8,16 @@
     {
       "id": "flow_frozen_glass",
       "name": "FLOW Frozen Glass",
-      "description": "Safe diagnostic 0.3.1: removes unavailable hook_utils import. No native hooks installed.",
+      "description": "Recovery build 0.3.2: minimal static settings screen; no hooks or callbacks.",
       "author": "andreshayak-bit",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "icon": "exteraPlugins/1",
       "category": [
         "appearance"
       ],
       "file": "plugins/flow_frozen_glass/flow_frozen_glass.plugin",
-      "sha256": "5ffc2d4d67e819e460907f06cefd45f0757d9f56791a209ea81f9a6c1b160617",
-      "size": 2659,
+      "sha256": "29b8566162a64b2bcd015224f6bb234dacc1feaa41d5f88566ff9f34bebf945a",
+      "size": 1578,
       "updated_at": "2026-12-07T00:00:00Z"
     }
   ]
