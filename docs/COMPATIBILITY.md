@@ -5,9 +5,10 @@
 - AyuGram Android Full
 - Build shown in the user's screenshot: `2026.11.04`
 - Plugin engine and Developer Mode are enabled.
+- Plugin settings screen reports **Python SDK `v1.4.6.4`** (confirmed by maintainer screenshot on 2026-12-07).
 - Android device; development is currently phone-only.
 
-The screenshot build identifier is not enough by itself to establish the internal exteraGram SDK version or exact plugin API revision.
+The plugin settings screenshot establishes the bundled Python SDK as `1.4.6.4`. This is sufficient for the SDK-side Partial Hooks API, but it does not by itself prove that the app build includes the required **exteraHook 1.0** runtime.
 
 ## Verified public documentation
 
@@ -33,9 +34,10 @@ AyuGram Android is based on exteraGram, but a date-style build label such as `20
 
 1. Exact app version / SDK version exposed by the installed build.
 2. Whether the installed build supports the current `BasePlugin` API unchanged.
-3. Which native UI components can be themed or hooked safely.
-4. Whether system-wide chat surfaces can be restyled without a native client fork.
-5. The correct installable artifact format for this exact build.
+3. Whether the app build includes exteraHook 1.0, required for Partial Hooks.
+4. Which native UI components can be themed or hooked safely.
+5. Whether system-wide chat surfaces can be restyled without a native client fork.
+6. The correct installable artifact format for this exact build.
 
 ## Engineering rule
 
