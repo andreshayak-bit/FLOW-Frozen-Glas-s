@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "name": "FLOW Frozen Glass",
+  "description": "A restrained frozen-glass appearance foundation for AyuGram Android.",
+  "author": "andreshayak-bit",
+  "homepage": "https://github.com/andreshayak-bit/FLOW-Frozen-Glas-s",
+  "plugins": [
+    {
+      "id": "flow_frozen_glass",
+      "name": "FLOW Frozen Glass",
+      "description": "Bootstrap 0.1.0: verifies plugin loading and settings rendering. Native chat styling is not active yet.",
+      "author": "andreshayak-bit",
+      "version": "0.1.0",
+      "icon": "exteraPlugins/1",
+      "category": ["appearance"],
+      "file": "plugins/flow_frozen_glass/flow_frozen_glass.plugin",
+      "sha256": "e72d76579471d3c0430a241092446428ae1c47d3e8f916221e071fb0750ee9b9",
+      "size": 1592,
+      "updated_at": "2026-12-07T00:00:00Z"
+    }
+  ]
+}
