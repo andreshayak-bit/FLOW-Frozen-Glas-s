@@ -8,16 +8,16 @@
     {
       "id": "flow_frozen_glass",
       "name": "FLOW Frozen Glass",
-      "description": "Diagnostic 0.2.0: checks Partial Hooks SDK API availability. Does not yet change native chat styling.",
+      "description": "Diagnostic 0.3.0: tests standard Xposed hook installation on a chat message cell. Does not change appearance yet.",
       "author": "andreshayak-bit",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "icon": "exteraPlugins/1",
       "category": [
         "appearance"
       ],
       "file": "plugins/flow_frozen_glass/flow_frozen_glass.plugin",
-      "sha256": "61f5e4a2654822762334cd435e7d85f82ae4fbef2478d7316eb6d09c5dbec181",
-      "size": 3191,
+      "sha256": "8b4d36f5c7762c8c40faed231ab04abf50e860496e138b74f66abb1d396a9175",
+      "size": 3126,
       "updated_at": "2026-12-07T00:00:00Z"
     }
   ]
