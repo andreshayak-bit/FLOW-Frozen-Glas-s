@@ -8,16 +8,16 @@
     {
       "id": "flow_frozen_glass",
       "name": "FLOW Frozen Glass",
-      "description": "Diagnostic 0.3.0: tests standard Xposed hook installation on a chat message cell. Does not change appearance yet.",
+      "description": "Safe diagnostic 0.3.1: removes unavailable hook_utils import. No native hooks installed.",
       "author": "andreshayak-bit",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "icon": "exteraPlugins/1",
       "category": [
         "appearance"
       ],
       "file": "plugins/flow_frozen_glass/flow_frozen_glass.plugin",
-      "sha256": "8b4d36f5c7762c8c40faed231ab04abf50e860496e138b74f66abb1d396a9175",
-      "size": 3126,
+      "sha256": "5ffc2d4d67e819e460907f06cefd45f0757d9f56791a209ea81f9a6c1b160617",
+      "size": 2659,
       "updated_at": "2026-12-07T00:00:00Z"
     }
   ]
