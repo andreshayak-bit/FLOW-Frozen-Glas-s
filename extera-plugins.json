@@ -8,14 +8,16 @@
     {
       "id": "flow_frozen_glass",
       "name": "FLOW Frozen Glass",
-      "description": "Bootstrap 0.1.0: verifies plugin loading and settings rendering. Native chat styling is not active yet.",
+      "description": "Diagnostic 0.2.0: checks Partial Hooks SDK API availability. Does not yet change native chat styling.",
       "author": "andreshayak-bit",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "icon": "exteraPlugins/1",
-      "category": ["appearance"],
+      "category": [
+        "appearance"
+      ],
       "file": "plugins/flow_frozen_glass/flow_frozen_glass.plugin",
-      "sha256": "e72d76579471d3c0430a241092446428ae1c47d3e8f916221e071fb0750ee9b9",
-      "size": 1592,
+      "sha256": "61f5e4a2654822762334cd435e7d85f82ae4fbef2478d7316eb6d09c5dbec181",
+      "size": 3191,
       "updated_at": "2026-12-07T00:00:00Z"
     }
   ]
